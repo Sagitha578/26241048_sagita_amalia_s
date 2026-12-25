@@ -1,4 +1,4 @@
-# Tugas Pertemuan 6 - Operator Logika
+# Tugas Pertemuan 12 - Operator Logika
 # Nama: Sagita amalia sukma
 # NIM: 26241048
 # Prodi: Pendidikan Teknologi Informasi
